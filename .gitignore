@@ -1,0 +1,4 @@
+build/
+__pycache__/
+src/python/__pycache__/
+output/caso_estudo.ppm
